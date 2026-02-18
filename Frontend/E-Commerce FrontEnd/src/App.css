@@ -1,0 +1,23 @@
+.blur-bg {
+  filter: blur(6px);
+  pointer-events: none;
+  user-select: none;
+}
+
+
+.auth-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.auth-box {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  width: 420px;
+}

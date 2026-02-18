@@ -1,0 +1,133 @@
+.hero {
+  display: flex;
+  background: linear-gradient(180deg, #fde1ff, #e1ffea22 60%);
+  min-height: calc(100vh - 80px);
+  padding-top: 80px;
+  color: black;
+  padding-top: 80px;
+  margin-top: 0;
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  padding-left: clamp(16px, 10vw, 180px);
+  padding-right: 16px;
+  line-height: 1.1;
+}
+.hero-left h2 {
+  color: #090909;
+  font-size: 26px;
+  font-weight: 600;
+}
+.hero-left p {
+  font-size: 60px;
+  font-weight: 500;
+  color: #171717;
+}
+.hero-hand-icon {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.hero-hand-icon img {
+  width: 105px;
+}
+.hero-latest-btn {
+  cursor: pointer;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  width: 310px;
+  height: 70px;
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 30px;
+  background: #ff4141;
+  border-radius: 75px;
+}
+.hero-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-right img {
+  max-width: 400px;
+  height: auto;
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero {
+    flex-direction: row;
+    min-height: auto;
+    padding: 100px 20px 40px;
+  }
+
+  .hero-left {
+    padding-left: 40px;
+    padding-right: 20px;
+  }
+
+  .hero-left p {
+    font-size: 38px;
+    line-height: 1.2;
+  }
+
+  .hero-right img {
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero {
+    flex-direction: column;
+    padding: 80px 10px 30px;
+    height: auto;
+    min-height: auto;
+  }
+
+  .hero-left {
+    padding-left: 0;
+    padding-right: 0;
+    gap: 14px;
+    text-align: left;
+  }
+
+  .hero-left h2 {
+    font-size: 18px;
+  }
+
+  .hero-left p {
+    font-size: 26px;
+    line-height: 1.2;
+  }
+
+  .hero-hand-icon {
+    justify-content: flex-start;
+  }
+
+  .hero-hand-icon img {
+    width: 80px;
+  }
+
+  .hero-latest-btn {
+    width: 200px;
+    height: 55px;
+    font-size: 18px;
+    margin: 20px auto 0;
+  }
+
+  .hero-right {
+    margin-top: 30px;
+  }
+
+  .hero-right img {
+    max-width: 85%;
+    height: auto;
+  }
+}

@@ -1,0 +1,106 @@
+/* Container */
+.new-product {
+  max-width: 520px;
+  margin: 30px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: #333;
+}
+
+/* Inputs & Select */
+.new-product input,
+.new-product select {
+  width: 100%;
+  padding: 11px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+.new-product input:focus,
+.new-product select:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+/* Error text */
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: -6px;
+}
+
+/* Checkbox row */
+.checkbox-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.checkbox-row label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Submit button */
+.new-product button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  background-color: #111827;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    transform 0.1s;
+}
+
+.new-product button:hover {
+  background-color: #1f2937;
+  transform: translateY(-1px);
+}
+
+.new-product button:active {
+  transform: translateY(0);
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .new-product {
+    max-width: 90%;
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .new-product {
+    margin: 16px;
+    padding: 18px;
+  }
+
+  .checkbox-row {
+    flex-direction: column;
+    align-items: flex-start; /* LEFT aligned on mobile */
+    gap: 10px;
+  }
+
+  .new-product button {
+    width: 100%;
+  }
+}

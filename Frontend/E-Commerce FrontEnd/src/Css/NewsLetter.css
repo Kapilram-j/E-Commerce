@@ -1,0 +1,132 @@
+.news-letter{
+    width:80% ;
+    min-height: calc(80vh - 60px); 
+    display: flex;
+    background: linear-gradient(180deg, #fde1ff,#e1ffea22 60%);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    padding: 0px 140px;
+    gap:30px;
+    
+}
+.news-letter h1{
+    color: #454545;
+    font-size: 40px;
+    font-weight: 600;
+}
+
+.news-letter p{
+    color: #454545;
+    font-size: 20px;
+}
+.news-letter div{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    background: white;
+    width: 730px;
+    height: 70px;
+    border-radius: 80px;
+    border: 1px solid #e3e3e3;
+}
+.news-letter input{
+    width: 500px;
+    margin-left: 30px;
+    border: none;
+    outline: none;
+    color: #616161;
+    font-family: poppins;
+    font-size: 16px;
+}
+.news-letter div button{
+    width: 210px;
+    height: 70px;
+    border-radius: 80px;
+    background: black;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .news-letter {
+    width: 90%;
+    min-height: auto;
+    padding: 60px 40px;
+    gap: 24px;
+    margin-bottom: 80px;
+  }
+
+  .news-letter h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+
+  .news-letter p {
+    font-size: 18px;
+    text-align: center;
+  }
+
+  .news-letter div {
+    width: 100%;
+    height: 60px;
+  }
+
+  .news-letter input {
+    width: 60%;
+    font-size: 15px;
+  }
+
+  .news-letter div button {
+    width: 180px;
+    height: 60px;
+    font-size: 15px;
+  }
+}
+@media (max-width: 390px) {
+
+  .news-letter {
+    width: 100%;
+    min-height: auto;
+    padding: 40px 16px;
+    gap: 20px;
+    margin-bottom: 60px;
+    text-align: left;
+  }
+
+  .news-letter h1 {
+    font-size: 24px;
+    line-height: 1.2;
+  }
+
+  .news-letter p {
+    font-size: 16px;
+  }
+
+  /* INPUT + BUTTON STACK */
+  .news-letter div {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    padding: 8px;
+    gap: 12px;
+    border-radius: 20px;
+  }
+
+  .news-letter input {
+    width: 100%;
+    margin-left: 0;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+
+  .news-letter div button {
+    width: 100%;
+    height: 48px;
+    font-size: 14px;
+    border-radius: 25px;
+  }
+}

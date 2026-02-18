@@ -1,0 +1,376 @@
+.cart-items {
+  width: 85%;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 30px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  color: black;
+}
+
+/* GRID LAYOUT (HEADER + ROW MUST MATCH) */
+.cartitems-format-main,
+.cartitems-format {
+  display: grid;
+  grid-template-columns:
+    1fr /* Image */
+    3fr /* Title */
+    1fr
+    1fr /* Price */
+    3fr /* Quantity */
+    1fr /* Total */
+    1fr; /* Remove */
+  align-items: center;
+  column-gap: 12px;
+}
+
+/* HEADER */
+.cartitems-format-main {
+  font-weight: 600;
+  color: #444;
+  padding-bottom: 15px;
+}
+
+.cartitems-format-main > * {
+  text-align: center;
+}
+
+/* DIVIDER */
+.cart-items hr {
+  border: none;
+  height: 1px;
+  background: #e5e5e5;
+  margin-bottom: 20px;
+}
+
+/* ROW */
+.cartitems-format {
+  padding: 18px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.cartitems-format > * {
+  text-align: center;
+}
+
+/* IMAGE */
+.carticon-product-icon {
+  width: 90px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 8px;
+  background: #f9f9f9;
+  margin: auto;
+  display: block;
+}
+
+/* TITLE */
+.cart-title {
+  color: #333;
+  font-weight: 500;
+}
+
+/* PRICE & TOTAL */
+.cart-price,
+.cart-total {
+  font-weight: 600;
+  color: #000;
+}
+
+/* QTY CONTROLS */
+.qty-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.qty-box button {
+  width: 34px;
+  height: 34px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.qty-box button:hover {
+  color: #fff;
+}
+
+.qty-box span {
+  min-width: 20px;
+  font-weight: 600;
+}
+
+/* REMOVE ICON */
+.remove-icon {
+  width: 18px;
+  margin: auto;
+  display: block;
+  cursor: pointer;
+  opacity: 0.7;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.remove-icon:hover {
+  transform: scale(1.2);
+  opacity: 1;
+} /* ===== TABLET VIEW ===== */
+.order-container {
+  width: 40%;
+  margin: 10px 60px;
+  background: #ffffff;
+  padding: 30px;
+  gap: 10px;
+  display: flex;
+  flex-direction: column;
+  color: black;
+}
+.address-box {
+  opacity: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.address-box.show {
+  opacity: 1;
+  max-height: 200px;
+  display: flex;
+  flex-direction: column;
+}
+
+#delivery-address {
+  box-shadow: 0 6px 20px rgba(181, 53, 53, 0.08);
+  padding: 10px;
+  height: 100px;
+  width: 70%;
+  border-radius: 10px;
+  font-size: 16px;
+}
+.order-container button {
+  width: 200px;
+  height: 50px;
+  color: #ccc;
+  border: none;
+  background-color: rgba(246, 99, 99);
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* ===== CART PAGE LAYOUT ===== */
+.form-cntainer {
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ===== INPUT FIELDS ===== */
+.form-cntainer input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.form-cntainer input:focus {
+  border-color: #ff4141;
+}
+
+/* ===== ERROR MESSAGE ===== */
+.error {
+  font-size: 13px;
+  color: #ff4141;
+  margin-top: -8px;
+}
+
+/* ===== BUTTONS ===== */
+.order-btn,
+.cnf-btn {
+  margin: 20px auto;
+  padding: 12px 22px;
+  border-radius: 10px;
+  border: none;
+  background-color: #ff4141;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+button:hover {
+  background-color: #e63636;
+}
+
+/* ===== CART BUTTON ALIGNMENT ===== */
+button {
+  display: block;
+  width: fit-content;
+}
+.empty-cart-msg {
+  color: #000;
+  text-align: center;
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 480px) {
+  .form-cntainer {
+    margin: 15px;
+    padding: 16px;
+  }
+
+  .form-cntainer input {
+    font-size: 14px;
+    padding: 10px 12px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .cart-items {
+    width: 96%;
+    padding: 22px;
+  }
+
+  .cartitems-format-main,
+  .cartitems-format {
+    grid-template-columns:
+      0.8fr /* Image */
+      2.5fr /* Title */
+      1fr /* Price */
+      2fr /* Quantity */
+      1fr /* Total */
+      0.6fr; /* Remove */
+
+    font-size: 14px;
+  }
+
+  /* IMAGE SIZE FIX */
+  .carticon-product-icon {
+    width: 70px;
+    height: 90px;
+  }
+
+  /* TITLE */
+  .cart-title {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  /* PRICE + TOTAL */
+  .cart-price,
+  .cart-total {
+    font-size: 14px;
+  }
+
+  /* QTY CONTROLS */
+  .qty-box {
+    gap: 6px;
+  }
+
+  .qty-box button {
+    width: 28px;
+    height: 28px;
+    font-size: 15px;
+  }
+
+  .qty-box span {
+    font-size: 14px;
+  }
+
+  /* REMOVE ICON */
+  .remove-icon {
+    width: 16px;
+  }
+}
+@media (max-width: 480px) {
+  .cart-items {
+    width: 100%;
+    margin: 20px auto;
+    padding: 12px;
+  }
+
+  /* Hide header */
+  .cartitems-format-main {
+    display: none;
+  }
+
+  /* Each cart item becomes a card */
+  .cartitems-format {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #eaeaea;
+    border-radius: 10px;
+    background: #fff;
+  }
+
+  /* Product image */
+  .carticon-product-icon {
+    width: 100%;
+    max-width: 140px;
+    height: auto;
+    margin: auto;
+  }
+
+  /* Title */
+  .cart-title {
+    font-size: 15px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* Price & total row */
+  .cart-price,
+  .cart-total {
+    font-size: 14px;
+    text-align: center;
+    font-weight: 600;
+  }
+
+  /* Quantity controls centered */
+  .qty-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .qty-box button {
+    width: 28px;
+    height: 28px;
+    font-size: 14px;
+  }
+
+  .qty-box span {
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  /* Remove icon centered */
+  .remove-icon {
+    width: 16px;
+    margin: auto;
+    display: block;
+  }
+}
